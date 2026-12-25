@@ -1,0 +1,12 @@
+{
+  "name": "engineering-virtual-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A shared virtual workspace for engineering lessons",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  }
+}
